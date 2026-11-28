@@ -1,4 +1,5 @@
 var blank;
+var graph;
 var buts=[];
 var going;
 var diffeq=2;
@@ -15,35 +16,35 @@ var image9;var image10; var image11;var image12;var image13;var image14;
 
 function preload(){
   graph=loadImage("https://cdn.glitch.com/19f08a01-77db-4e74-8c0c-a25bfce718d7%2Fgraph-clipart-blank.png?v=1574648755057");
-  image0=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/diffeq0.png?v=1702381450287")
+  image0=loadImage("diffEq0.png")
   images.push(image0);
-  image1=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image1.png?v=1702398476302");
+  image1=loadImage("diffEq1.png");
   images.push(image1);
-  image2=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image2.png?v=1702398484671");
+  image2=loadImage("diffEq2.png");
   images.push(image2);
-  image3=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image3.png?v=1702398492069");
+  image3=loadImage("diffEq3.png");
   images.push(image3);
-  image4=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image4.png?v=1702398500209");
+  image4=loadImage("diffEq4.png");
   images.push(image4);
-  image5=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image5.png?v=1702424433082");
+  image5=loadImage("diffEq5.png");
   images.push(image5);
-  image6=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image6.png?v=1702424443946");
+  image6=loadImage("diffEq6.png");
   images.push(image6);
-  image7=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image7.png?v=1702424789557");
+  image7=loadImage("diffEq7.png");
   images.push(image7);
-  image8=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image8.png?v=1702424796568");
+  image8=loadImage("diffEq8.png");
   images.push(image8);
-  image9=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image9.png?v=1702426897864");
+  image9=loadImage("diffEq9.png");
   images.push(image9);
-  image10=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image10.png?v=1702426905001");
+  image10=loadImage("diffEq10.png");
   images.push(image10);
-  image11=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image11.png?v=1702467323671");
+  image11=loadImage("diffEq11.png");
   images.push(image11);
-  image12=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image12.png?v=1702467837481");
+  image12=loadImage("diffEq12.png");
   images.push(image12);
-  image13=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/image13.png?v=1702467843004");
+  image13=loadImage("diffEq13.png");
   images.push(image13);
-  image14=loadImage("https://cdn.glitch.global/d223eda8-04c6-40bc-b285-3ec4dcb80cca/imagequiz.png?v=1702658546052");
+  image14=loadImage("diffEq14.png");
   images.push(image14);
 }
 

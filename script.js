@@ -15,7 +15,7 @@ var image9;var image10; var image11;var image12;var image13;var image14;
 
 
 function preload(){
-  graph=loadImage("https://cdn.glitch.com/19f08a01-77db-4e74-8c0c-a25bfce718d7%2Fgraph-clipart-blank.png?v=1574648755057");
+  graph=loadImage("graph.png");
   image0=loadImage("diffEq0.png")
   images.push(image0);
   image1=loadImage("diffEq1.png");

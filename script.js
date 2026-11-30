@@ -91,7 +91,7 @@ function TI(){
   var y;
   var nextx;
   var nexty;
-  for (var x=-7;x<7.01;x+=(1/44.15)){
+  for (var x=-7;x<7.01;x+=(1/44.19)){
     for(var parse=0;parse<expression.length;parse++){
       if(expression[parse]=="x"){tempexp[parse]=x;}
       
@@ -164,8 +164,8 @@ function showfield(){
   var a;
   var m;
   fill(255);
-  for(var y=58;y<700;y+=44.35){
-    for(var x=63;x<700;x+=44.15){
+  for(var y=58;y<700;y+=44.32){
+    for(var x=63;x<700;x+=44.19){
       m=getslope(x,y);
       a=geta(m);
       noStroke();

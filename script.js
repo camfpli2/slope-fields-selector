@@ -160,6 +160,7 @@ function showingall(){
   thrupoint(xx,yy);
 }
 
+
 // function showfield(){
 //   var a;
 //   var m;
@@ -202,7 +203,7 @@ function showfield(){
       else{line(x,y-10,x,y+10)}
       xxx++;
     }
-    y--;
+    yyy--;
   }
 }
 

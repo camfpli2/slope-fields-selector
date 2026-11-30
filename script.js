@@ -305,7 +305,7 @@ class funselect{
       }
       this.press=true;
       background(250);
-      image(graph,17,12,710,728);
+      image(graph,17,12,710,710);
       showfield();  
       thrupoint(map(-4,-7,7,50,680),map(3,7,-7,60,690));
       showbuts();

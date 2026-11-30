@@ -61,7 +61,7 @@ function setup(){
     selectors.push(new funselect(750+floor(i/5)*220,10+90*(i%5),i,images[i]));
   }
   
-  image(graph,17,12,710,728);
+  image(graph,17,12,710,710);
   showfield();
   thrupoint(map(-4,-7,7,50,680),map(3,7,-7,60,690));
   showbuts();
@@ -257,7 +257,7 @@ class button{
       }
       else if(this.text=="CLEAR"){
         background(250);
-        image(graph,17,12,710,728);
+        image(graph,17,12,710,710);
         showfield();
         showbuts();
         showselectors();

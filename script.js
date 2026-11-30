@@ -63,7 +63,7 @@ function setup(){
   
   image(graph,17,12,710,710);
   showfield();
-  thrupoint(map(-4,-7,7,50,680),map(3,7,-7,60,690));
+  thrupoint(map(-4,-8,8,18,726),map(3,8,-8,13,721));
   showbuts();
   showselectors();
 }

@@ -144,7 +144,7 @@ function touchStarted(){
     selectors[h].tapit();
   }
   
-  if(mouseX<680&&mouseY<690){
+  if(mouseX<727&&mouseY<740){
     thrupoint(mouseX,mouseY);
   }
   //return false;

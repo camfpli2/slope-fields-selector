@@ -114,7 +114,7 @@ function thrupoint(x,y){
   b=random(255);
   c=random(255);
   stroke(a,b,c);
-  console.log(a,b,c);
+  console.log(mouseX,mouseY);
   var nexty;
   for(var z=x;z<680;z++){
     nexty=y-getslope(z,y);

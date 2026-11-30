@@ -102,7 +102,7 @@ function TI(){
     
   }
   for(d=0;d<allpoints.length-1;d++){
-    line(map(allpoints[d][0],-8,8,18,726),map(allpoints[d][1],8,-8,60,690),map(allpoints[d+1][0],-7,7,50,680),map(allpoints[d+1][1],7,-7,60,690));
+    line(map(allpoints[d][0],-8,8,18,726),map(allpoints[d][1],8,-8,13,721),map(allpoints[d+1][0],-8,8,18,726),map(allpoints[d+1][1],8,-8,13,721));
   }
   
 }

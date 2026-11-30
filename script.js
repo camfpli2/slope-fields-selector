@@ -189,6 +189,7 @@ function showfield(){
   var xxx=-7;
   fill(255);
   for(var y=58;y<700;y+=44.25){  //y's go from 13 to 721 to correspond to [-8,8]
+    xxx=-7;
     for(var x=63;x<700;x+=44.25){  //x's go from 18 to 726
       m=getxyslope(xxx,yyy);
       a=geta(m);

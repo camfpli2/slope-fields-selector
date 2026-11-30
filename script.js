@@ -91,7 +91,7 @@ function TI(){
   var y;
   var nextx;
   var nexty;
-  for (var x=-7;x<7.01;x+=(1/44.25)){
+  for (var x=-8;x<8.01;x+=(1/44.25)){
     for(var parse=0;parse<expression.length;parse++){
       if(expression[parse]=="x"){tempexp[parse]=x;}
       
@@ -102,7 +102,7 @@ function TI(){
     
   }
   for(d=0;d<allpoints.length-1;d++){
-    line(map(allpoints[d][0],-7,7,50,680),map(allpoints[d][1],7,-7,60,690),map(allpoints[d+1][0],-7,7,50,680),map(allpoints[d+1][1],7,-7,60,690));
+    line(map(allpoints[d][0],-8,8,18,726),map(allpoints[d][1],8,-8,60,690),map(allpoints[d+1][0],-7,7,50,680),map(allpoints[d+1][1],7,-7,60,690));
   }
   
 }
@@ -164,8 +164,8 @@ function showfield(){
   var a;
   var m;
   fill(255);
-  for(var y=58;y<700;y+=44.32){
-    for(var x=63;x<700;x+=44.25){
+  for(var y=58;y<700;y+=44.25){  //y's go from 13 to 721 to correspond to [-8,8]
+    for(var x=63;x<700;x+=44.25){  //x's go from 18 to 726
       m=getslope(x,y);
       a=geta(m);
       noStroke();
@@ -182,8 +182,8 @@ function showfield(){
 }
 
 function getslope(xx,yy){
-  var x=map(xx,50,680,-7,7);
-  var y=map(yy,60,690,7,-7);
+  var x=map(xx,18,726,-8,8);
+  var y=map(yy,13,721,8,-8);
   if(state===0){var ans = .5*x+y-1;}
   else if(state===1){var ans = 2*x;}
   else if(state===2){var ans = exp(x-y);}
@@ -307,7 +307,7 @@ class funselect{
       background(250);
       image(graph,17,12,710,710);
       showfield();  
-      thrupoint(map(-4,-7,7,50,680),map(3,7,-7,60,690));
+      thrupoint(map(-4,-8,8,18,726),map(3,8,-8,13,721));
       showbuts();
       showselectors();
       rightpanel();

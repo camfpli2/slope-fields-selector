@@ -161,26 +161,7 @@ function showingall(){
 }
 
 
-// function showfield(){
-//   var a;
-//   var m;
-//   fill(255);
-//   for(var y=58;y<700;y+=44.25){  //y's go from 13 to 721 to correspond to [-8,8]
-//     for(var x=63;x<700;x+=44.25){  //x's go from 18 to 726
-//       m=getslope(x,y);
-//       a=geta(m);
-//       noStroke();
-//       ellipse(x,y,3,3);
-//       stroke(200,0,0);
-//       strokeWeight(4);
-//       if(m!==Infinity&&m!==-Infinity){
-//         line(x,y,x+a,y-m*a);
-//         line(x,y,x-a,y+m*a);
-//       }
-//       else{line(x,y-10,x,y+10)}
-//     }
-//   }
-// }
+
 
 function showfield(){
   var a;

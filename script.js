@@ -165,7 +165,7 @@ function showfield(){
   var m;
   fill(255);
   for(var y=60;y<700;y+=45){
-    for(var x=50;x<700;x+=45){
+    for(var x=63;x<700;x+=45){
       m=getslope(x,y);
       a=geta(m);
       noStroke();

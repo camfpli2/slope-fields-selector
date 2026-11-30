@@ -251,7 +251,7 @@ class button{
         clearInterval(going);
       }
       else if(this.text=="FIELD"){
-          image(graph,17,12,710,728);
+          image(graph,17,12,710,710);
 
         showfield();
       }
